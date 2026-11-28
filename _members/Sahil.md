@@ -2,7 +2,7 @@
 name: Sahil
 image: images/Sahil_Swami_1.jpeg
 role: phd
-seniority: 3
+seniority: 2
 group: alum
 has_publications: false
 links:

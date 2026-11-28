@@ -2,7 +2,7 @@
 name: Irene Minz
 image: images/IreneMinz.jpg
 role: phd
-seniority: 2
+seniority: 3
 group: alum
 has_publications: false
 links:
