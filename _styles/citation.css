@@ -17,6 +17,10 @@
   flex-shrink: 0;
 }
 
+.citation-image:has(img[src*="fallback.svg"]) {
+  display: none;
+}
+
 .citation-image img {
   position: absolute;
   inset: 0;
