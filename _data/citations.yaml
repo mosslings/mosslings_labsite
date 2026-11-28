@@ -152,7 +152,7 @@
   orcid: 0000-0003-1065-166X
   plugin: sources.py
   file: sources.yaml
-  image: https://academic.oup.com/view-large/figure/363705174/kiac153f6.tif
+  image: images/Pub_JExB_2022.jpeg
 - id: doi:10.1093/plphys/kiab261
   title: The unique bryophyte-specific repeat-containing protein SHORT-LEAF regulates
     gametophore development in moss
