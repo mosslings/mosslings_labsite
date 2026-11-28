@@ -11,7 +11,7 @@
   orcid: 0000-0003-1065-166X
   plugin: sources.py
   file: sources.yaml
-  image: images/Pub_tplants.2026_06_012.jpg
+  image: images/Pub_tplants_2026_06_012.jpg
 - id: doi:10.1111/nph.19348
   title: "<i>Physcomitrium patens</i>\n                    response to elevated CO\n\
     \                    <sub>2</sub>\n                    is flexible and determined\
@@ -45,7 +45,7 @@
   orcid: 0000-0003-1065-166X
   plugin: sources.py
   file: sources.yaml
-  image: images/Pub_s11103-023-01398-6.png
+  image: images/Pub_s11103_023_01398_6.png
 - id: doi:10.1093/plphys/kiad515
   title: Peptides from conserved tandem direct repeats of SHORT-LEAF regulate gametophore
     development in moss <i>P. patens</i>
@@ -190,7 +190,7 @@
   orcid: 0000-0003-1065-166X
   plugin: sources.py
   file: sources.yaml
-  image: images/Pub_s00438-019-01532-4.png
+  image: images/Pub_s00438_019_01532_4.png
 - id: doi:10.1186/s12870-014-0325-0
   title: Flower development, pollen fertility and sex expression analyses of three
     sexual phenotypes of Coccinia grandis
