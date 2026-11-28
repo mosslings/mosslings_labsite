@@ -1,6 +1,21 @@
 
 - id: doi:10.1093/plphys/kiac153
-  image: https://academic.oup.com/view-large/figure/363705174/kiac153f6.tif
+  image: images/Pub_kiac153f6.jpeg
 
 - id: doi:10.1093/jxb/erac138
   image: images/Pub_JExB_2022.jpeg
+
+- id: doi:10.1016/j.tplants.2026.06.012
+  image: images/Pub_tplants.2026_06_012.jpg
+
+- id: doi:10.1007/s11103-023-01398-6
+  image: images/Pub_s11103-023-01398-6.png
+
+- id:
+  image: images/
+
+- id:
+  image: images/
+
+- id:
+  image: images/

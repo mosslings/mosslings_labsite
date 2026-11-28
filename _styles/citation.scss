@@ -24,6 +24,10 @@ $wrap: 800px;
   // box-shadow: var(--shadow);
 }
 
+.citation-image:has(img[src*="fallback.svg"]) {
+  display: none;
+}
+
 .citation-image img {
   position: absolute;
   inset: 0;
